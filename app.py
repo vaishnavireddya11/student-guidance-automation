@@ -2,7 +2,7 @@ import os
 import streamlit as st
 import pandas as pd
 from groq import Groq
-git add .
+
 
 
 groq_api_key = st.secrets["GROQ_API_KEY"]
