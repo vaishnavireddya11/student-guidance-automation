@@ -1,0 +1,51 @@
+Student_ID,Student_Name,Department,Year,Parent_Name,Attendance_Percentage,Missed_Assignments,Student_Issues_Raised,Parent_Complaints,Pending_Followups,Risk_Level,Suggested_Action,Action_Done
+ST101,Rahul Sharma,EEE,2,Parent of Rahul Sharma,91,1,0,2,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST102,Priya Reddy,MECH,2,Parent of Priya Reddy,58,0,0,0,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST103,Arjun Kumar,MECH,1,Parent of Arjun Kumar,90,0,0,0,3,Green,No immediate action required,Pending
+ST104,Sneha Patel,MECH,3,Parent of Sneha Patel,77,4,0,2,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST105,Vikram Singh,CIVIL,4,Parent of Vikram Singh,88,1,2,0,0,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
+ST106,Anjali Mehta,MECH,4,Parent of Anjali Mehta,73,4,3,1,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST107,Rohit Verma,MECH,2,Parent of Rohit Verma,57,2,3,0,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST108,Kavya Nair,CSE,1,Parent of Kavya Nair,68,0,3,2,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST109,Aman Gupta,CIVIL,3,Parent of Aman Gupta,90,1,3,1,3,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
+ST110,Neha Joshi,ECE,1,Parent of Neha Joshi,75,1,1,2,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST111,Siddharth Rao,EEE,4,Parent of Siddharth Rao,75,0,3,2,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST112,Pooja Das,MECH,3,Parent of Pooja Das,60,1,1,2,0,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST113,Kiran Yadav,EEE,3,Parent of Kiran Yadav,70,4,1,2,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST114,Meera Iyer,CSE,4,Parent of Meera Iyer,62,0,0,1,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST115,Aditya Jain,EEE,1,Parent of Aditya Jain,74,2,1,2,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST116,Divya Kapoor,CSE,4,Parent of Divya Kapoor,94,3,2,1,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST117,Nikhil Bansal,MECH,2,Parent of Nikhil Bansal,69,3,2,1,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST118,Swathi Reddy,CIVIL,2,Parent of Swathi Reddy,71,0,1,1,1,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
+ST119,Harsha Vardhan,EEE,4,Parent of Harsha Vardhan,64,2,3,0,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST120,Deepak Mishra,CSE,4,Parent of Deepak Mishra,72,1,3,2,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST121,Tanvi Shah,MECH,3,Parent of Tanvi Shah,82,4,1,1,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST122,Manoj Kumar,ECE,2,Parent of Manoj Kumar,85,2,3,1,3,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
+ST123,Ritika Singh,MECH,4,Parent of Ritika Singh,94,3,3,1,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST124,Sandeep Reddy,CSE,1,Parent of Sandeep Reddy,86,2,1,0,2,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
+ST125,Ayesha Khan,CIVIL,4,Parent of Ayesha Khan,86,2,2,1,0,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
+ST126,Varun Teja,EEE,3,Parent of Varun Teja,60,4,2,0,0,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST127,Lavanya Gupta,MECH,3,Parent of Lavanya Gupta,70,4,1,1,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST128,Karthik Reddy,ECE,1,Parent of Karthik Reddy,60,2,0,2,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST129,Simran Kaur,CIVIL,1,Parent of Simran Kaur,92,0,0,2,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST130,Gaurav Sharma,EEE,2,Parent of Gaurav Sharma,64,4,3,2,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST131,Ishita Malhotra,ECE,2,Parent of Ishita Malhotra,81,4,0,0,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST132,Akash Verma,CSE,1,Parent of Akash Verma,73,4,1,0,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST133,Nandini Iyer,CSE,1,Parent of Nandini Iyer,57,0,2,2,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST134,Pranav Joshi,CSE,1,Parent of Pranav Joshi,91,2,3,2,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST135,Shreya Das,ECE,1,Parent of Shreya Das,75,4,3,1,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST136,Rakesh Patel,CIVIL,4,Parent of Rakesh Patel,55,3,1,1,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST137,Komal Jain,ECE,4,Parent of Komal Jain,58,0,3,2,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST138,Yash Agarwal,ECE,2,Parent of Yash Agarwal,75,3,0,2,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST139,Snehal Patil,MECH,4,Parent of Snehal Patil,91,2,0,2,0,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST140,Ankit Sharma,CSE,2,Parent of Ankit Sharma,89,1,0,0,3,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
+ST141,Bhavya Singh,CIVIL,3,Parent of Bhavya Singh,85,3,0,2,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST142,Tejaswini Reddy,ECE,3,Parent of Tejaswini Reddy,55,3,2,0,0,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST143,Rohan Mehta,MECH,3,Parent of Rohan Mehta,94,3,1,1,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST144,Pallavi Nair,EEE,3,Parent of Pallavi Nair,63,4,3,1,3,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST145,Abhishek Kumar,EEE,2,Parent of Abhishek Kumar,70,1,1,0,2,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
+ST146,Sana Sheikh,CIVIL,3,Parent of Sana Sheikh,65,4,1,1,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST147,Vivek Gupta,ECE,3,Parent of Vivek Gupta,90,0,2,2,1,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST148,Anusha Rao,EEE,1,Parent of Anusha Rao,62,0,3,0,2,Red,"Immediate intervention required: Call student, notify parents, escalate if needed",Pending
+ST149,Mohit Jain,CIVIL,2,Parent of Mohit Jain,95,0,0,1,2,Green,No immediate action required,Pending
+ST150,Preeti Sharma,CIVIL,4,Parent of Preeti Sharma,87,2,3,1,3,Yellow,Monitor student: Send reminder and schedule follow-up,Pending
